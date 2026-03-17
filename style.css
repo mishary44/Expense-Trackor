@@ -93,7 +93,7 @@ h2 {
 .expenses p {
   color: #dc2626;
 }
-.transaction-list {
+#transaction-list {
   list-style: none;
   max-height: 500px;
   overflow-y: auto;
@@ -144,7 +144,7 @@ h2 {
 .transaction.income {
   border-right-color: #059669;
 }
-.transaction.expenses {
+.transaction.expense {
   border-right-color: #dc2626;
 }
 .transaction .delete-btn {
@@ -162,7 +162,7 @@ h2 {
 .transaction:hover .delete-btn {
   opacity: 1;
 }
-.transaction .delete-btn :hover {
+.transaction .delete-btn:hover {
   background-color: #fee2e2;
   transform: scale(1.1);
 }
